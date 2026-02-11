@@ -1,0 +1,31 @@
+﻿<Window x:Class="PlanLekcjiApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Plan Lekcji" Height="400" Width="500">
+
+    <StackPanel Margin="10">
+        <Label Content="Nazwa przedmiotu:"/>
+        <TextBox x:Name="TxtNazwa"/>
+
+        <Label Content="Godzina:"/>
+        <TextBox x:Name="TxtGodzina"/>
+
+        <Label Content="Sala:"/>
+        <TextBox x:Name="TxtSala"/>
+
+        <Label Content="Dzień tygodnia:"/>
+        <ComboBox x:Name="ComboDzien">
+            <ComboBoxItem Content="Poniedziałek" IsSelected="True"/>
+            <ComboBoxItem Content="Wtorek"/>
+            <ComboBoxItem Content="Środa"/>
+            <ComboBoxItem Content="Czwartek"/>
+            <ComboBoxItem Content="Piątek"/>
+        </ComboBox>
+
+        <Button Content="DODAJ" Click="BtnAdd_Click" Margin="0,10,0,5"/>
+        <Button Content="USUŃ ZAZNACZONE" Click="BtnDelete_Click"/>
+
+        <DataGrid x:Name="DataGridPlan" Margin="0,10,0,0" Height="150" 
+                  AutoGenerateColumns="True" CanUserAddRows="False"/>
+    </StackPanel>
+</Window>
